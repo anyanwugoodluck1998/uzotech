@@ -1,0 +1,794 @@
+/*
+
+body{
+    padding: 0;
+    margin: 0;
+}
+
+.nav ul li {
+  list-style: none ;
+  display: inline-block;
+  padding-right: 25px;
+  
+}
+
+.nav ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    font-weight: 600s;
+}
+
+.nav ul li a:hover{
+    background-color: blue
+    
+}
+
+.nav ul{
+    float: right;
+
+}
+
+.logo {
+   float: left;
+}
+
+.logo img{
+    width: 50px;
+}
+
+.for-header{
+    padding-right: 50px;
+    padding-left: 50px;
+    padding-top: 10px;
+    background-color: rgb(226, 110, 110);
+    height: 60px;
+}
+
+.bg-image{
+    background-image: url('./bg 1.jpg'); 
+    height: 400px; 
+    background-size: cover;
+    background-position: center;
+    opacity: 0.4;
+}
+
+#bg-text a {
+    color: white;
+    font-size: 50px;
+    font-weight: 800;
+    
+}
+
+#bg-text p {
+    color: white;
+    text-align: center;
+    font-size: 30px;
+}
+
+.background-container{
+    background: black;
+}
+
+#bg-text{
+    position: absolute;
+    top: 240px;
+    left: 360px;
+}
+
+.first-sec  img {
+    width: 25%;
+    float: left;
+    max-height: 250px;
+    min-height: 250px;
+    object-fit: cover;
+}
+
+.first-sec{
+    padding: 0 10px 0 10px;
+}
+
+ .code-easy{
+    text-align: center;
+    margin-top: 300px;
+    margin-bottom: 70px;
+}
+
+ .code-easy a{
+    font-size: 32px;
+    font-weight: lighter ;
+}
+
+
+
+.col-2 img{
+    width:380px;
+}
+
+.two-col{
+    display: grid;
+    grid-template-columns: auto auto;
+    width: 850px; 
+    margin: auto auto; 
+    column-gap: 0px;
+    background-color: aquamarine;
+}
+.col-1 a{
+    font-size: 18px; 
+    display: block;
+    margin-top: 100px
+    padding: 0 30px 0 30px;
+    align-items: center;
+    padding: 0 20px 0 20px; 
+    
+}
+
+.cc2{
+    background-color: tomato;
+}
+
+.cc2 a{
+    color: white;
+}
+
+
+
+.sv1 img{
+    width: 100%;
+    min-width: 150px;
+    max-width: 150px;
+}
+
+.service{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    width: 1000px;
+    margin: auto auto;
+    column-gap: 30px;
+    margin-top: 80px;
+    background-color: black;
+    padding-top: 30px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 40px 0 40px 0;
+}
+
+.sv1 h3{
+    text-align:center;
+    color: white;
+    
+}
+
+footer{
+    margin-top: 80px;
+    background-color: rgb(245, 242, 242);
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.ft-section{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    width: 1200px;
+    margin: auto auto;
+}
+
+.ft1 li{
+    list-style: none;
+    text-align: left;
+    
+}
+
+.ft1 li a{
+    text-decoration: none;
+    font-size: 18px;
+    line-height: 2;
+    color: black;
+
+}
+
+.ft1 li:hover{
+    color: red;
+
+}
+
+.ft1 li a:hover{
+    color: red;
+}
+
+*/
+
+
+
+/* =================================
+   GENERAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    color: #333;
+    background: #f8f9fc;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =================================
+   HEADER AND NAVIGATION
+================================= */
+
+header {
+    background: #101d35;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+.for-header {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.nav {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 75px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav ul li a {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav ul li a:hover {
+    color: #fca311;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.background-container {
+    min-height: 550px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.bg-image {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(rgba(10,20,40,0.7),
+        rgba(10,20,40,0.75)),
+        url("./images/img4.jpg") center/cover no-repeat;
+    z-index: 0;
+}
+
+#bg-text {
+    position: relative;
+    z-index: 1;
+    padding: 25px;
+}
+
+#bg-text h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+#bg-text p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero-btn,
+.section-btn {
+    display: inline-block;
+    background: #fca311;
+    color: #101d35;
+    padding: 12px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover,
+.section-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   FIRST IMAGE GALLERY
+================================= */
+
+.first-sec {
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.first-sec img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.first-sec img:hover {
+    transform: scale(1.05);
+}
+
+
+/* =================================
+   CODING SECTION
+================================= */
+
+.code-easy {
+    background: #101d35;
+    padding: 55px 20px;
+    text-align: center;
+    color: white;
+}
+
+.code-easy h2 {
+    font-size: 36px;
+    color: #fca311;
+    margin-bottom: 10px;
+}
+
+.code-easy p {
+    font-size: 17px;
+}
+
+
+/* =================================
+   CAROUSEL
+================================= */
+
+.carousel-section {
+    text-align: center;
+    padding: 65px 5%;
+}
+
+.carousel-section h2,
+.services-section h2,
+.contact-section h2 {
+    font-size: 32px;
+    color: #101d35;
+    margin-bottom: 10px;
+}
+
+.carousel-section > p {
+    margin-bottom: 30px;
+}
+
+.carousel {
+    max-width: 1000px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slide {
+    display: flex;
+    transition: transform 0.6s ease;
+}
+
+.slide img {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.control {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.control button {
+    background: #101d35;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.control button:hover {
+    background: #fca311;
+    color: #101d35;
+}
+
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.carousel-dots button {
+    width: 12px;
+    height: 12px;
+    border: none;
+    border-radius: 50%;
+    background: #bbb;
+    cursor: pointer;
+}
+
+.carousel-dots button.active {
+    background: #fca311;
+}
+
+
+/* =================================
+   TWO COLUMN SECTIONS
+================================= */
+
+.two-col {
+    width: 90%;
+    max-width: 1200px;
+    margin: 70px auto;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.col-1,
+.col-2 {
+    flex: 1;
+}
+
+.col-1 h2 {
+    color: #101d35;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.col-1 p {
+    margin-bottom: 25px;
+    line-height: 1.9;
+}
+
+.col-2 img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+
+/* =================================
+   SERVICES
+================================= */
+
+.services-section {
+    background: #edf1f8;
+    padding: 70px 5%;
+    text-align: center;
+}
+
+.service-intro {
+    margin-bottom: 40px;
+}
+
+.service {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.sv1 {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.sv1:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.sv1 img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    margin: 0 auto 20px;
+}
+
+.sv1 h3 {
+    color: #101d35;
+    margin-bottom: 12px;
+}
+
+
+/* =================================
+   CONTACT SECTION
+================================= */
+
+.contact-section {
+    padding: 65px 20px;
+    text-align: center;
+    background: white;
+}
+
+.contact-section p {
+    margin-bottom: 25px;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background: #101d35;
+    color: white;
+    padding-top: 55px;
+}
+
+.ft-section {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.ft1 h3 {
+    color: #fca311;
+    margin-bottom: 20px;
+}
+
+.ft1 ul {
+    list-style: none;
+}
+
+.ft1 ul li {
+    margin-bottom: 12px;
+}
+
+.ft1 ul li a {
+    color: #ddd;
+    transition: 0.3s;
+}
+
+.ft1 ul li a:hover {
+    color: #fca311;
+    padding-left: 5px;
+}
+
+.copyright {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #34415a;
+}
+
+
+/* =================================
+   TABLET RESPONSIVENESS
+================================= */
+
+@media (max-width: 900px) {
+
+    .first-sec {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav ul {
+        gap: 15px;
+    }
+
+}
+
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 768px) {
+
+    .nav {
+        min-height: 75px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav ul {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #101d35;
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .nav ul.show {
+        display: flex;
+    }
+
+    .background-container {
+        min-height: 430px;
+    }
+
+    #bg-text h1 {
+        font-size: 32px;
+    }
+
+    #bg-text p {
+        font-size: 16px;
+    }
+
+    .first-sec {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .first-sec img {
+        height: 160px;
+    }
+
+    .two-col {
+        flex-direction: column;
+        gap: 30px;
+        margin: 45px auto;
+    }
+
+    .choose-us .col-2 {
+        order: 2;
+    }
+
+    .choose-us .col-1 {
+        order: 1;
+    }
+
+    .col-2 img {
+        height: 280px;
+    }
+
+    .service {
+        grid-template-columns: 1fr;
+    }
+
+    .slide img {
+        height: 260px;
+    }
+
+    .ft-section {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .first-sec {
+        grid-template-columns: 1fr;
+    }
+
+    #bg-text h1 {
+        font-size: 27px;
+    }
+
+    .code-easy h2 {
+        font-size: 28px;
+    }
+
+}
+ 
+
+/* CONTACT DETAILS */
+
+.contact-details {
+    margin: 25px 0;
+}
+
+.contact-details p {
+    margin: 12px 0;
+    font-size: 17px;
+}
+
+.contact-details a {
+    color: #14213d;
+    font-weight: bold;
+}
+
+.contact-details a:hover {
+    color: #fca311;
+}
+ 
+
+.whatsapp-btn {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+    background: #128C7E;
+    transform: translateY(-3px);
+}
